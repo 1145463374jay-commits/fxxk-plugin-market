@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "Ed25519",
+  "keyId": "fxxk.official.2026-08",
+  "signature": "sTrtLAZS3pIo2vHzyVYcvY7bzYG4dGJ-H31FtohHxngxwM-gG5rRwecUX_yK98dSL51UMJ6OVNiYN_BsgwkOBg",
+  "catalog": {
+    "items": [
+      {
+        "catalogId": "fxxk.example.review-tools",
+        "pluginId": "fxxk.example.review-tools",
+        "name": "FxxK Review Tools 示例",
+        "description": "展示 FxxK Native 插件的声明式 IDE contribution、Skill 和 Prompt 接入。",
+        "manifest": {
+          "schemaVersion": 1,
+          "id": "fxxk.example.review-tools",
+          "name": "FxxK Review Tools 示例",
+          "version": "1.0.0",
+          "description": "展示 FxxK Native 插件的声明式 IDE contribution、Skill 和 Prompt 接入。",
+          "contributes": {
+            "commands": [
+              {
+                "id": "fxxk.example.review-project",
+                "title": "审查当前项目",
+                "category": "FxxK 示例"
+              }
+            ],
+            "views": [
+              {
+                "id": "fxxk.example.review-sidebar",
+                "title": "审查工具",
+                "location": "activity-bar",
+                "order": 100
+              }
+            ],
+            "panels": [
+              {
+                "id": "fxxk.example.review-results",
+                "title": "审查结果",
+                "defaultLocation": "bottom",
+                "order": 100
+              }
+            ]
+          },
+          "permissions": {
+            "workspace": "read",
+            "network": [],
+            "browser": false,
+            "externalProcesses": false
+          },
+          "engines": {
+            "fxxk": ">=0.1.0"
+          },
+          "entrypoints": {
+            "skills": [
+              "skills/review-project/SKILL.md"
+            ],
+            "prompts": [
+              "prompts/review-summary.md"
+            ]
+          },
+          "marketplace": {
+            "publisher": "FxxK Examples",
+            "license": "MIT",
+            "categories": [
+              "development",
+              "productivity"
+            ],
+            "keywords": [
+              "review",
+              "example",
+              "agent"
+            ]
+          }
+        },
+        "publisher": {
+          "id": "fxxk-examples",
+          "name": "FxxK Examples",
+          "verified": true
+        },
+        "source": "fxxk",
+        "latestVersion": "1.0.0",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "manifest": {
+              "schemaVersion": 1,
+              "id": "fxxk.example.review-tools",
+              "name": "FxxK Review Tools 示例",
+              "version": "1.0.0",
+              "description": "展示 FxxK Native 插件的声明式 IDE contribution、Skill 和 Prompt 接入。",
+              "contributes": {
+                "commands": [
+                  {
+                    "id": "fxxk.example.review-project",
+                    "title": "审查当前项目",
+                    "category": "FxxK 示例"
+                  }
+                ],
+                "views": [
+                  {
+                    "id": "fxxk.example.review-sidebar",
+                    "title": "审查工具",
+                    "location": "activity-bar",
+                    "order": 100
+                  }
+                ],
+                "panels": [
+                  {
+                    "id": "fxxk.example.review-results",
+                    "title": "审查结果",
+                    "defaultLocation": "bottom",
+                    "order": 100
+                  }
+                ]
+              },
+              "permissions": {
+                "workspace": "read",
+                "network": [],
+                "browser": false,
+                "externalProcesses": false
+              },
+              "engines": {
+                "fxxk": ">=0.1.0"
+              },
+              "entrypoints": {
+                "skills": [
+                  "skills/review-project/SKILL.md"
+                ],
+                "prompts": [
+                  "prompts/review-summary.md"
+                ]
+              },
+              "marketplace": {
+                "publisher": "FxxK Examples",
+                "license": "MIT",
+                "categories": [
+                  "development",
+                  "productivity"
+                ],
+                "keywords": [
+                  "review",
+                  "example",
+                  "agent"
+                ]
+              }
+            },
+            "downloadUrl": "https://raw.githubusercontent.com/1145463374jay-commits/fxxk-plugin-market/main/bundles/fxxk.example.review-tools/1.0.0/bundle.json",
+            "checksumSha256": "1e500bfec34857c31af602beb1450b286234d118b6abcd08fa86f2854632a5ae",
+            "sizeBytes": 2436,
+            "publishedAt": "2026-08-19T12:00:00.000Z",
+            "signature": {
+              "schemaVersion": 1,
+              "algorithm": "Ed25519",
+              "keyId": "fxxk.official.2026-08",
+              "signature": "MaI0N9VxGEibV5fGFDlhLmANVH1MSSlJocVjC-kQRlVh6v563g2Au_14rb5k9K0Rx0S3TkJTMbpcc2_QjXiaCQ"
+            }
+          }
+        ],
+        "categories": [
+          "development",
+          "productivity"
+        ],
+        "keywords": [
+          "review",
+          "example",
+          "agent"
+        ],
+        "verified": true,
+        "downloadCount": 0,
+        "updatedAt": "2026-08-19T12:00:00.000Z"
+      }
+    ]
+  }
+}

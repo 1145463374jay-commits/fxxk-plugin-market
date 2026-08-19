@@ -1,0 +1,77 @@
+{
+  "format": "fxxk-plugin-bundle@1",
+  "manifest": {
+    "schemaVersion": 1,
+    "id": "fxxk.example.review-tools",
+    "name": "FxxK Review Tools 示例",
+    "version": "1.0.0",
+    "description": "展示 FxxK Native 插件的声明式 IDE contribution、Skill 和 Prompt 接入。",
+    "contributes": {
+      "commands": [
+        {
+          "id": "fxxk.example.review-project",
+          "title": "审查当前项目",
+          "category": "FxxK 示例"
+        }
+      ],
+      "views": [
+        {
+          "id": "fxxk.example.review-sidebar",
+          "title": "审查工具",
+          "location": "activity-bar",
+          "order": 100
+        }
+      ],
+      "panels": [
+        {
+          "id": "fxxk.example.review-results",
+          "title": "审查结果",
+          "defaultLocation": "bottom",
+          "order": 100
+        }
+      ]
+    },
+    "permissions": {
+      "workspace": "read",
+      "network": [],
+      "browser": false,
+      "externalProcesses": false
+    },
+    "engines": {
+      "fxxk": ">=0.1.0"
+    },
+    "entrypoints": {
+      "skills": [
+        "skills/review-project/SKILL.md"
+      ],
+      "prompts": [
+        "prompts/review-summary.md"
+      ]
+    },
+    "marketplace": {
+      "publisher": "FxxK Examples",
+      "license": "MIT",
+      "categories": [
+        "development",
+        "productivity"
+      ],
+      "keywords": [
+        "review",
+        "example",
+        "agent"
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "skills/review-project/SKILL.md",
+      "encoding": "utf8",
+      "content": "---\nname: review-project\ndescription: Review the current project for correctness, security, and maintainability when the user asks for a code review.\n---\n\n# Review Project\n\nInspect the relevant source files and tests before reporting findings.\n\nFor each finding:\n\n- cite the affected file and line;\n- explain the concrete user impact;\n- propose the smallest safe correction.\n\nDo not modify files unless the user asks for implementation.\n"
+    },
+    {
+      "path": "prompts/review-summary.md",
+      "encoding": "utf8",
+      "content": "---\ndescription: Summarize the current project's review findings and verification status\n---\n\nReview the current project and return:\n\n1. Blocking correctness or security findings.\n2. Important maintainability risks.\n3. Tests and checks already run.\n4. The next smallest verifiable action.\n"
+    }
+  ]
+}
